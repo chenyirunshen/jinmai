@@ -299,3 +299,74 @@ html[lang=zh-CN] .hero-editorial h1{font-size:clamp(56px,6vw,84px);line-height:1
 .catalog-grid.single-result{grid-template-columns:minmax(0,420px)}.catalog-grid.single-result .product-image{aspect-ratio:auto;min-height:180px}.catalog-grid.single-result .product-image img{height:auto;min-height:180px;max-height:600px;object-fit:contain}
 @media(max-width:760px){.catalog-grid.single-result{grid-template-columns:minmax(0,1fr)}}
 .floating-whatsapp{position:fixed;right:20px;bottom:74px;z-index:40;display:inline-flex;align-items:center;gap:6px;padding:10px 14px;border-radius:999px;background:#25D366;color:#fff;font-size:12px;font-weight:600;letter-spacing:.04em;box-shadow:0 8px 24px rgba(0,0,0,.18);text-decoration:none;transition:transform .2s,box-shadow .2s}.floating-whatsapp:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(0,0,0,.22)}
+
+/* Clearer B2B hierarchy (2026-12-29): same editorial brand, easier to scan */
+body{font-size:16px}
+.announcement{font-size:11px;letter-spacing:.08em}
+.announcement a{text-decoration:underline;text-underline-offset:3px}
+.nav nav{font-size:14px}
+.nav-actions{font-size:13px}
+.nav-quote{background:var(--ink);color:var(--paper);border-color:var(--ink);padding:12px 20px}
+.eyebrow{font-size:11px}
+.hero-editorial .eyebrow{font-size:12px;letter-spacing:.18em}
+.hero-editorial h1{font-size:clamp(58px,6.4vw,96px)}
+html[lang=zh-CN] .hero-editorial h1{font-size:clamp(50px,5.6vw,80px)}
+.hero-lede{font-size:17px!important;line-height:1.75!important;max-width:560px}
+.hero-lede strong{color:#fff;font-weight:600}
+.hero-buttons{gap:16px;flex-wrap:wrap}
+.hero-buttons .button{font-size:13px;padding:17px 26px}
+.button.whatsapp{background:#25D366;border-color:#25D366;color:#fff}
+.button.whatsapp:hover{background:#1eb85a}
+.hero-bottom{font-size:11px;letter-spacing:.1em}
+.hero-bottom b{font-family:var(--serif);font-size:22px;letter-spacing:0;margin-right:8px;font-weight:400}
+.category-strip{background:var(--paper);border-bottom:1px solid var(--line);padding:26px 0 30px}
+.category-strip .wrap{display:flex;align-items:center;gap:18px}
+.category-strip h2{font:11px Arial;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.category-pills{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.category-pills::-webkit-scrollbar{display:none}
+.category-pills a{white-space:nowrap;border:1px solid #b9c4b1;border-radius:999px;padding:11px 18px;font-size:14px;background:#fff8;transition:.2s}
+.category-pills a:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.category-pills a span{color:var(--gold);font-size:12px;margin-left:6px}
+.category-pills a:hover span{color:#e5d9bc}
+.brand-statement{padding-block:34px}
+.trade-strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:0}
+.trade-item{padding:28px 30px;border-left:1px solid var(--line)}
+.trade-item:first-child{border-left:0;padding-left:0}
+.trade-item h3{font-size:24px;margin-bottom:8px}
+.trade-item p{font-size:14px;line-height:1.65}
+.trade-item span{font-size:11px}
+.section-heading p{font-size:15px}
+.text-link{font-size:13px}
+.product-meta{font-size:11px}
+.buyer-grid .source-product h3{font-size:26px}
+.product-cat{font-size:12px!important;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)!important}
+.product-links{flex-direction:column;gap:10px;margin-top:16px}
+.product-links .inquire{display:flex;justify-content:center;background:var(--ink);color:var(--paper);text-decoration:none;padding:13px 16px;font-size:13px}
+.product-links .inquire:hover{background:#45604a;text-decoration:none}
+.product-links a:not(.inquire){font-size:12px;text-align:center}
+.collection-tile p{font-size:12px}
+.catalogue-banner p{font-size:15px}
+.story-copy p{font-size:15px}
+.step p{font-size:14px}
+.trade-cta p{font-size:15px}
+.footer-grid>div>a:not(.wordmark),.footer-grid>div>p{font-size:13px}
+.footer-bottom{font-size:11px}
+.floating-contact{display:none!important}
+.floating-whatsapp{bottom:22px;font-size:14px;padding:14px 20px}
+@media(max-width:760px){
+  .announcement{font-size:9px}
+  .hero-editorial{min-height:0}
+  .editorial-layout{min-height:0;padding-bottom:96px}
+  .hero-lede{font-size:15px!important}
+  .hero-buttons .button{flex:1;justify-content:center;gap:10px}
+  .hero-feature{display:none}
+  .hero-bottom{flex-wrap:wrap;gap:8px 18px;font-size:9px}
+  .hero-bottom b{font-size:18px}
+  .category-strip .wrap{display:block}
+  .category-strip h2{margin-bottom:14px}
+  .trade-strip .wrap{grid-template-columns:1fr;padding:8px 0}
+  .trade-item{border-left:0;border-top:1px solid var(--line);padding:20px 0}
+  .trade-item:first-child{border-top:0}
+  .buyer-grid{gap:34px 16px}
+  .product-links .inquire{padding:12px 8px;font-size:12px}
+}
